@@ -1,0 +1,10 @@
+{
+  "name": "Routine Alarm",
+  "description": "A task-based morning routine clock to make sure you get out of bed and complete consecutive morning items.",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="100%" height="100%">
+  <defs>
+    <!-- Background Gradient representing dawn -->
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f172a" />
+      <stop offset="100%" stop-color="#020617" />
+    </linearGradient>
+    
+    <!-- Sun Glow Gradient -->
+    <linearGradient id="sunGrad" x1="0%" y1="100%" x2="0%" y2="0%">
+      <stop offset="0%" stop-color="#ea580c" />
+      <stop offset="50%" stop-color="#f97316" />
+      <stop offset="100%" stop-color="#f59e0b" />
+    </linearGradient>
+
+    <!-- Bell Metallic Accent Gradient -->
+    <linearGradient id="accentGrad" x1="0%" y1="0%" x2="100%" y2="150%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.9" />
+      <stop offset="50%" stop-color="#ffedd5" stop-opacity="0.8" />
+      <stop offset="100%" stop-color="#b45309" stop-opacity="0.2" />
+    </linearGradient>
+
+    <filter id="glow" x="-10%" y="-10%" width="120%" height="120%">
+      <feGaussianBlur stdDeviation="15" result="blur" />
+      <feComposite in="SourceGraphic" in2="blur" operator="over" />
+    </filter>
+  </defs>
+
+  <!-- Solid rounded background for PWA maskable compliance -->
+  <rect width="100%" height="100%" fill="url(#bgGrad)" rx="112" />
+
+  <g transform="translate(0, 10)">
+    <!-- Aura Ring / Radial Energy Waves of Dawn -->
+    <circle cx="256" cy="276" r="160" fill="none" stroke="#f59e0b" stroke-opacity="0.08" stroke-width="4" />
+    <circle cx="256" cy="276" r="130" fill="none" stroke="#f59e0b" stroke-opacity="0.12" stroke-width="3" />
+    <circle cx="256" cy="276" r="100" fill="none" stroke="#f59e0b" stroke-opacity="0.18" stroke-width="2" />
+
+    <!-- Rising Sun Base representing mornings -->
+    <path d="M120 340 C140 220, 372 220, 392 340" fill="url(#sunGrad)" opacity="0.95" filter="url(#glow)" />
+
+    <!-- Stylized Horizon Sea lines -->
+    <line x1="90" y1="340" x2="422" y2="340" stroke="#f97316" stroke-width="6" stroke-linecap="round" opacity="0.8" />
+    <line x1="130" y1="358" x2="382" y2="358" stroke="#ea580c" stroke-width="4" stroke-linecap="round" opacity="0.6" />
+    <line x1="180" y1="372" x2="332" y2="372" stroke="#ea580c" stroke-width="3" stroke-linecap="round" opacity="0.4" />
+
+    <!-- Stylized Alarm Clock Bells / Left & Right Clappers -->
+    <path d="M150 170 A 30 30 0 1 1 180 140 L 150 170 Z" fill="#f59e0b" opacity="0.85" />
+    <path d="M362 170 A 30 30 0 1 0 332 140 L 362 170 Z" fill="#f59e0b" opacity="0.85" />
+
+    <!-- Sleek Alarm Clock Legs -->
+    <line x1="160" y1="350" x2="130" y2="380" stroke="#94a3b8" stroke-width="8" stroke-linecap="round" />
+    <line x1="352" y1="350" x2="382" y2="380" stroke="#94a3b8" stroke-width="8" stroke-linecap="round" />
+
+    <!-- Main Alarm Clock Face Outline (Elegant design spacing) -->
+    <circle cx="256" cy="256" r="88" fill="#0f172a" stroke="#f97316" stroke-width="6" />
+
+    <!-- Glowing Ring Inside Clock -->
+    <circle cx="256" cy="256" r="82" fill="none" stroke="url(#accentGrad)" stroke-width="2" opacity="0.4" />
+
+    <!-- Clock Center Pin -->
+    <circle cx="256" cy="256" r="8" fill="#f59e0b" />
+
+    <!-- Sleek clock pointers representing start of day (e.g. 6:00 AM) -->
+    <!-- Hour Pointer (Pointing straight down towards 6) -->
+    <line x1="256" y1="256" x2="256" y2="306" stroke="#f59e0b" stroke-width="6" stroke-linecap="round" />
+    <!-- Minute Pointer (Pointing straight up towards 12) -->
+    <line x1="256" y1="256" x2="256" y2="196" stroke="#cbd5e1" stroke-width="4" stroke-linecap="round" />
+
+    <!-- High-tech ticking indicators -->
+    <line x1="256" y1="174" x2="256" y2="182" stroke="#f59e0b" stroke-width="3" />
+    <line x1="256" y1="330" x2="256" y2="338" stroke="#f59e0b" stroke-width="3" />
+    <line x1="174" y1="256" x2="182" y2="256" stroke="#f59e0b" stroke-width="3" />
+    <line x1="330" y1="256" x2="338" y2="256" stroke="#f59e0b" stroke-width="3" />
+  </g>
+</svg>

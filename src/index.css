@@ -1,0 +1,116 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;705&family=Montserrat:wght@600;700;800&family=JetBrains+Mono:wght@400;500&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+  --font-display: "Montserrat", sans-serif;
+
+  --color-primary-peach: #ffb59a;
+  --color-primary-orange: #ff5c00;
+  --color-secondary-teal: #48f5e2;
+  --color-dark-surface: #101415;
+  --color-dark-surface-bright: #363a3b;
+  --color-dark-surface-container: #1d2022;
+  --color-dark-surface-high: #272a2c;
+  --color-dark-surface-lowest: #0b0f10;
+  --color-dark-text: #e0e3e5;
+  --color-dark-text-variant: #e4beb1;
+}
+
+/* Glass and active neon glows matching the custom Stitch UI */
+.glass-card {
+  background: rgba(50, 53, 55, 0.25);
+  backdrop-filter: blur(24px);
+  -webkit-backdrop-filter: blur(24px);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.active-task-glow {
+  box-shadow: 0 0 20px rgba(255, 92, 0, 0.15);
+  border-color: rgba(255, 181, 154, 0.4);
+}
+
+.flame-glow {
+  filter: drop-shadow(0 0 8px rgba(255, 92, 0, 0.6));
+}
+
+::-webkit-scrollbar {
+  width: 4px;
+  height: 4px;
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 99px;
+}
+
+/* Custom animations for Task Icons */
+@keyframes ring {
+  0%, 100% { transform: rotate(0deg); }
+  20%, 60% { transform: rotate(-15deg); }
+  40%, 80% { transform: rotate(15deg); }
+}
+.animate-alarm-ring {
+  animation: ring 0.6s ease-in-out infinite;
+}
+
+@keyframes brush {
+  0%, 100% { transform: translateX(0) rotate(0deg); }
+  25% { transform: translateX(-6px) rotate(-10deg); }
+  75% { transform: translateX(6px) rotate(10deg); }
+}
+.animate-toothbrush {
+  animation: brush 0.5s ease-in-out infinite;
+}
+
+@keyframes drink {
+  0%, 100% { transform: rotate(0deg) translateY(0); }
+  50% { transform: rotate(28deg) translateY(-2px); }
+}
+.animate-water-sip {
+  animation: drink 1.5s ease-in-out infinite;
+}
+
+@keyframes workout {
+  0%, 100% { transform: translateY(0) scale(1); }
+  50% { transform: translateY(-8px) scale(1.05); }
+}
+.animate-workout-bounce {
+  animation: workout 1.2s cubic-bezier(0.4, 0, 0.2, 1) infinite;
+}
+
+@keyframes musical-float {
+  0%, 100% { transform: translateY(0) rotate(-6deg); opacity: 0.8; }
+  50% { transform: translateY(-7px) rotate(6deg); opacity: 1; }
+}
+.animate-music-bob {
+  animation: musical-float 2s ease-in-out infinite;
+}
+
+@keyframes wash {
+  0%, 100% { opacity: 0.6; transform: scale(1); }
+  50% { opacity: 1; transform: scale(1.1); }
+}
+.animate-bath-drip {
+  animation: wash 0.8s ease-in-out infinite;
+}
+
+@keyframes flushing {
+  0%, 100% { transform: scale(1) rotate(0deg); }
+  33% { transform: scale(0.9) rotate(-15deg); }
+  66% { transform: scale(1.05) rotate(10deg); }
+}
+.animate-flush-toilet {
+  animation: flushing 1.4s ease-in-out infinite;
+}
+
+@keyframes keyboard-type {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-2px); }
+}
+.animate-work-type {
+  animation: keyboard-type 0.4s ease-in-out infinite;
+}
+
